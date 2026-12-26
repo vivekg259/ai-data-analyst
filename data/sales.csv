@@ -1,0 +1,13 @@
+month,city,product,units,revenue
+Jan,Lucknow,Notebook,120,6000
+Jan,Noida,Pen,300,4500
+Feb,Lucknow,Notebook,150,7500
+Feb,Delhi,Bag,40,20000
+Mar,Noida,Notebook,180,9000
+Mar,Delhi,Pen,500,7500
+Apr,Lucknow,Bag,55,27500
+Apr,Noida,Bag,35,17500
+May,Delhi,Notebook,200,10000
+May,Lucknow,Pen,350,
+Jun,Noida,Pen,420,6300
+Jun,Delhi,Bag,60,30000
